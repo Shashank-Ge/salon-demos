@@ -1,31 +1,313 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Salon website previews</title>
-<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:56px auto;padding:0 20px;color:#1d1d1f}h1{font-size:28px}h2{font-size:15px;color:#666;margin:28px 0 6px;font-weight:600}a{display:block;padding:14px 18px;margin:8px 0;border:1px solid #ddd;border-radius:12px;text-decoration:none;color:inherit;font-weight:600}a:hover{border-color:#1d1d1f}small{display:block;font-weight:400;color:#666}</style></head><body>
-<h1>Salon website previews</h1>
-<h2>Bellandur</h2>
-<a href="mr-hair-crafts.html">Mr. Hair Crafts<small>Men&#x27;s Grooming</small></a>
-<a href="style-mantra-unisex-salon.html">Style Mantra Unisex Salon<small>Unisex Salon</small></a>
-<a href="royal-mens-salon.html">Royal Mens Salon<small>Men&#x27;s Grooming</small></a>
-<a href="mens-cave-barber-shop.html">Mens Cave Barber Shop<small>Barber Shop</small></a>
-<h2>HSR Layout</h2>
-<a href="rise-beauty-studio.html">Rise Beauty Studio<small>Beauty Studio</small></a>
-<a href="namma-beauty-world.html">Namma Beauty World<small>Unisex Salon</small></a>
-<a href="glam-zone-womens-salon.html">Glam Zone Women&#x27;s Salon<small>Women&#x27;s Salon</small></a>
-<a href="embellish-salon.html">Embellish Salon<small>Salon for Women</small></a>
-<a href="feather-touch-salon.html">Feather Touch Salon for Women<small>Salon for Women</small></a>
-<a href="lotus-beauty-salon.html">Lotus Beauty Salon<small>Beauty Salon</small></a>
-<h2>JP Nagar</h2>
-<a href="perfect-care-family-salon.html">Perfect Care Family Salon<small>Family Salon</small></a>
-<a href="beyond-style-unisex-salon.html">Beyond Style Unisex Salon<small>Unisex Salon</small></a>
-<a href="the-glam-room.html">The Glam Room<small>Salon and Skin Clinic</small></a>
-<a href="queens-beauty-makeup-studio.html">Queen&#x27;s Beauty &amp; Makeup Studio<small>Beauty and Makeup Studio</small></a>
-<a href="glow-touch-salon.html">Glow Touch Salon &amp; Academy<small>Salon for Ladies and Kids</small></a>
-<a href="eves-chetana-salon.html">Eve&#x27;s Chetana Salon &amp; Makeup Studio<small>Salon</small></a>
-<a href="dr-durga-makeup-studio.html">Dr. Durga Makeup Studio &amp; Academy<small>Makeup Studio and Academy</small></a>
-<h2>Whitefield</h2>
-<a href="sea-unisex-salon.html">Sea Unisex Salon<small>Unisex Salon</small></a>
-<a href="de-hair-story-mens-salon.html">De Hair Story Men&#x27;s Salon<small>Men&#x27;s Salon</small></a>
-<a href="modern-unisex-saloon.html">Modern Unisex Saloon<small>Unisex Saloon</small></a>
-<a href="cutting-edge-mens-salon.html">Cutting Edge Men&#x27;s Salon<small>Men&#x27;s Salon</small></a>
-<h2>Koramangala</h2>
-<a href="salon-brockz.html">Salon Brockz<small>Unisex Salon</small></a>
-</body></html>
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Shashank Goel | White-label web developer for agencies, Bengaluru</title>
+<meta name="description" content="I build fast, mobile-first business websites for agencies to sell under their own brand. 22 live sites, React and Node.js, based in Bengaluru.">
+<meta property="og:title" content="Shashank Goel, white-label web developer">
+<meta property="og:description" content="Websites your agency can sell. 22 live sites built, delivered under your brand.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#101114">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101114'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-weight='700' font-size='30' fill='%23FFD84D'%3ESG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F3F2EE; --card:#FFFFFF; --ink:#101114; --ink-2:#55565C; --line:#DEDCD5;
+  --blue:#2440E8; --blue-deep:#1A30B8; --yellow:#FFD84D; --night:#101114;
+  --display:'Familjen Grotesk', system-ui, sans-serif; --text:'Instrument Sans', system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{font-family:var(--text);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.025em;line-height:1.02}
+h2{font-size:clamp(36px,5vw,60px)}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--ink-2);max-width:58ch}
+section{padding:clamp(72px,9vw,120px) 0}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .15s,background .2s,border-color .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:19px;height:19px}
+.btn-wa{background:#1FA855;color:#fff}.btn-wa:hover{background:#178F47}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:#2A2C33}
+.btn-line{border:1.5px solid var(--line);background:var(--card)}.btn-line:hover{border-color:var(--ink)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.scrolled{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:19px}
+.logo i{width:34px;height:34px;border-radius:9px;background:var(--ink);color:var(--yellow);display:grid;place-items:center;font-style:normal;font-size:14px}
+.nav-links{display:flex;gap:26px;margin-left:auto;font-size:15px;font-weight:500}
+.nav-links a{text-decoration:none;color:var(--ink-2)}.nav-links a:hover{color:var(--ink)}
+.nav .btn{height:42px;padding:0 18px;font-size:15px}
+@media(max-width:860px){.nav-links{display:none}.nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding:clamp(48px,7vw,96px) 0 clamp(40px,5vw,64px)}
+.avail{display:inline-flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.avail i{width:8px;height:8px;border-radius:50%;background:#1F8A5B;box-shadow:0 0 0 4px rgba(31,138,91,.16)}
+.hero h1{font-size:clamp(48px,8.4vw,118px);margin:26px 0 0;max-width:14ch}
+.hero h1 mark{background:linear-gradient(transparent 62%,var(--yellow) 62%,var(--yellow) 92%,transparent 92%);color:inherit;padding:0 .04em}
+.hero .lede{margin:28px 0 36px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1.5px solid var(--ink)}
+.facts div{padding:22px 22px 0 0}
+.facts b{display:block;font-family:var(--display);font-size:clamp(30px,3.6vw,46px);letter-spacing:-.03em;line-height:1}
+.facts span{display:block;margin-top:8px;font-size:14.5px;color:var(--ink-2);max-width:24ch}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr;gap:8px 0}}
+
+/* wall */
+.wall{background:var(--night);color:#fff;padding:clamp(64px,8vw,104px) 0}
+.wall h2{color:#fff}
+.wall .lede{color:rgba(255,255,255,.68)}
+.wall-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.honest{margin-top:18px;font-size:14.5px;color:rgba(255,255,255,.6);max-width:62ch}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:36px 0 26px}
+.filters button{height:40px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.18);font-size:14.5px;font-weight:600;color:rgba(255,255,255,.8)}
+.filters button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.filters button small{opacity:.6;font-weight:500;margin-left:4px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.site{display:block;text-decoration:none;color:inherit}
+.frame{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:#1C1D22;border:1px solid rgba(255,255,255,.1);transition:transform .25s,border-color .25s}
+.site:hover .frame{transform:translateY(-4px);border-color:rgba(255,255,255,.35)}
+.frame .bar{position:absolute;inset:0 0 auto 0;height:24px;background:#24252B;display:flex;align-items:center;gap:6px;padding:0 10px;z-index:2}
+.frame .bar i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.22)}
+.frame .bar span{margin-left:8px;font-size:11px;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.frame .shot{position:absolute;top:24px;left:0;width:1280px;height:800px;transform-origin:0 0;border:0;pointer-events:none;background:var(--swatch,#fff)}
+.frame .ph{position:absolute;inset:24px 0 0 0;display:grid;place-items:center;font-family:var(--display);font-size:22px;font-weight:700;padding:20px;text-align:center}
+.meta{display:flex;justify-content:space-between;gap:12px;margin-top:14px;align-items:baseline}
+.meta h3{font-size:19px;letter-spacing:-.01em}
+.meta small{display:block;font-size:13.5px;color:rgba(255,255,255,.55);margin-top:3px}
+.meta .open{font-size:13.5px;font-weight:600;color:var(--yellow);white-space:nowrap}
+.more{margin-top:34px;display:flex;justify-content:center}
+.more .btn{background:transparent;border:1.5px solid rgba(255,255,255,.25);color:#fff}
+.more .btn:hover{border-color:#fff}
+@media(max-width:980px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+
+/* includes */
+.inc-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink);margin-top:48px}
+.inc{padding:28px 28px 30px 0;border-bottom:1px solid var(--line)}
+.inc:nth-child(3n+2),.inc:nth-child(3n+3){padding-left:28px;border-left:1px solid var(--line)}
+.inc h3{font-size:22px;margin-bottom:8px}
+.inc p{color:var(--ink-2);font-size:15.5px}
+@media(max-width:900px){.inc-grid{grid-template-columns:1fr}.inc,.inc:nth-child(3n+2),.inc:nth-child(3n+3){padding:24px 0;border-left:0}}
+
+/* services */
+.services{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.svc-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(32px,6vw,96px);align-items:start}
+.svc-list{list-style:none}
+.svc-list li{display:grid;grid-template-columns:1fr auto;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}
+.svc-list li:first-child{border-top:1.5px solid var(--ink)}
+.svc-list h3{font-size:24px}
+.svc-list p{color:var(--ink-2);font-size:15.5px;margin-top:4px}
+.svc-list .tag{align-self:start;font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--paper);white-space:nowrap}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr}}
+
+/* process */
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:48px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px 24px}
+.steps li:before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--ink);color:var(--yellow);font-family:var(--display);font-weight:700;margin-bottom:18px}
+.steps b{display:block;font-family:var(--display);font-size:19px;line-height:1.15;margin-bottom:6px}
+.steps span{font-size:14.5px;color:var(--ink-2)}
+.terms{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.terms span{font-size:14.5px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+@media(max-width:1000px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px)}
+.about p+p{margin-top:16px}
+.about .lede{color:var(--ink)}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.stack span{font-size:14px;font-weight:500;padding:7px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+.cards{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.card small{font-size:13px;font-weight:600;color:var(--blue)}
+.card h3{font-size:21px;margin:6px 0 6px}
+.card p{font-size:15px;color:var(--ink-2)}
+.card a{font-weight:600;font-size:14.5px;color:var(--blue)}
+.oss{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.oss span{font-family:var(--display);font-weight:700;font-size:18px;padding:6px 12px;border-radius:8px;background:var(--paper)}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--blue);color:#fff;text-align:left}
+.contact h2{color:#fff;font-size:clamp(42px,7vw,96px);max-width:13ch}
+.contact .lede{color:rgba(255,255,255,.8);margin:24px 0 36px}
+.contact .btn-line{background:transparent;border-color:rgba(255,255,255,.4);color:#fff}
+.contact .btn-line:hover{border-color:#fff}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:28px 0 40px;font-size:14px;color:var(--ink-2)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><i>SG</i>Shashank Goel</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#process">How I work</a><a href="#about">About</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/918920728628?text=Hi%20Shashank%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20website%20project." target="_blank" rel="noopener">WhatsApp me</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="wrap">
+    <span class="avail"><i></i>Taking on agency projects in Bengaluru</span>
+    <h1>Websites your agency can <mark>sell.</mark></h1>
+    <p class="lede">I'm a white-label web developer. Your agency sells the website under its own brand, I build it to a fixed quote and deadline, and your client never hears from me.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-ink" href="#work">See 22 live sites</a>
+      <a class="btn btn-wa" href="https://wa.me/918920728628?text=Hi%20Shashank%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20website%20project." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Talk on WhatsApp</a>
+    </div>
+    <div class="facts">
+      <div><b>22</b><span>live business websites built and deployed</span></div>
+      <div><b>3</b><span>open-source projects I've contributed merged code to</span></div>
+      <div><b>100%</b><span>mobile-first, with booking, maps and SEO built in</span></div>
+      <div><b>BLR</b><span>based in Bengaluru, happy to meet in person</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wall" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="wall-head">
+      <div>
+        <h2 id="work-h">Recent work</h2>
+        <p class="lede" style="margin-top:16px">Each one is a live site with its own design, built from the business's real Google listing: hours, reviews, photos and location.</p>
+        <p class="honest">These are concept sites I built for local Bengaluru salons to pitch them a website. They show the quality and speed you'd get on your clients' projects.</p>
+      </div>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by type"></div>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="btn" type="button" id="more">Show all 22 sites</button></div>
+  </div>
+</section>
+
+<section aria-labelledby="inc-h">
+  <div class="wrap">
+    <h2 id="inc-h">What every site includes</h2>
+    <p class="lede" style="margin-top:16px">Not just a pretty homepage. These are the features small-business clients actually use, built in as standard.</p>
+    <div class="inc-grid">
+      <div class="inc"><h3>Booking on WhatsApp</h3><p>Customers pick services, a date and a time slot. Past slots grey out, closed days are blocked, and the booking lands in the business's WhatsApp ready to confirm.</p></div>
+      <div class="inc"><h3>Live open or closed status</h3><p>Shows "Open now, until 9 PM" or "Opens tomorrow at 10 AM" in local time, with each day's real hours.</p></div>
+      <div class="inc"><h3>Real reviews and ratings</h3><p>Google rating, review count, a review carousel and what customers mention most, so trust is visible straight away.</p></div>
+      <div class="inc"><h3>Mobile first</h3><p>Designed for phones before desktops, with a sticky Call, WhatsApp and Book bar where people actually tap.</p></div>
+      <div class="inc"><h3>Found on Google</h3><p>Local business markup, page titles and link previews set up, so the site shows properly in search and on WhatsApp.</p></div>
+      <div class="inc"><h3>Easy for you to edit</h3><p>Services, prices, photos and hours live in one clearly marked block, so your team can update content without touching the layout.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services" aria-labelledby="svc-h">
+  <div class="wrap svc-grid">
+    <div>
+      <h2 id="svc-h">What I can build for your clients</h2>
+      <p class="lede" style="margin-top:16px">Send me the brief and the brand. I'll send back a fixed quote and a timeline the same day.</p>
+    </div>
+    <ul class="svc-list">
+      <li><div><h3>Small business websites</h3><p>Salons, clinics, cafes, gyms, shops and local services. Fast, mobile-first, with booking or enquiry built in.</p></div><span class="tag">Most requested</span></li>
+      <li><div><h3>Landing pages</h3><p>Single pages for ad campaigns and launches, built to load fast and convert.</p></div><span class="tag">Quick turnaround</span></li>
+      <li><div><h3>Custom web apps</h3><p>Dashboards, booking systems and portals in React, Next.js and Node.js, with Firebase, Supabase or PostgreSQL behind them.</p></div><span class="tag">React and Node</span></li>
+      <li><div><h3>Redesigns and fixes</h3><p>Bring an old or broken site up to date: speed, mobile layout, forms and SEO basics.</p></div><span class="tag">Overflow work</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="process" aria-labelledby="proc-h">
+  <div class="wrap">
+    <h2 id="proc-h">How we'd work together</h2>
+    <p class="lede" style="margin-top:16px">Simple, written down, and white-label from start to finish.</p>
+    <ol class="steps">
+      <li><b>You send the brief</b><span>Pages, references, brand assets and the deadline your client needs.</span></li>
+      <li><b>Fixed quote</b><span>I confirm scope, price, revisions and delivery date in writing before starting.</span></li>
+      <li><b>Build with a preview link</b><span>You see progress on a private link you can share with your client.</span></li>
+      <li><b>Revisions</b><span>Your feedback, or your client's through you, worked in quickly.</span></li>
+      <li><b>Handover under your brand</b><span>Final files, hosting help and a short guide for your team. No mention of me anywhere.</span></li>
+    </ol>
+    <div class="terms"><span>50% to start, 50% on handover</span><span>Fixed price per project</span><span>Your client stays yours</span><span>Happy to sign an NDA</span></div>
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <div>
+      <h2 id="about-h">About me</h2>
+      <p class="lede" style="margin-top:20px">I'm Shashank, a developer in Bengaluru studying Computer Science (AI and ML) at Polaris School of Technology.</p>
+      <p style="margin-top:16px">Beyond business websites, I build full-stack apps and contribute to large open-source projects. That means the sites I hand you are built properly underneath: clean code, sensible structure, and nothing that breaks when your client asks for one more change.</p>
+      <div class="stack"><span>React</span><span>Next.js</span><span>TypeScript</span><span>JavaScript</span><span>Node.js</span><span>Express</span><span>Python</span><span>Go</span><span>Firebase</span><span>Supabase</span><span>PostgreSQL</span><span>MongoDB</span><span>Docker</span></div>
+    </div>
+    <div class="cards">
+      <div class="card"><small>Open source</small><h3>Merged contributions</h3><p>Code accepted into widely used open-source security and cloud projects.</p><div class="oss"><span>Keycloak</span><span>OpenFGA</span><span>Kyverno</span></div></div>
+      <div class="card"><small>Full-stack app</small><h3>AI Brand Tracker</h3><p>Next.js 15, Groq LLaMA 3.3 70B with streaming responses, Firebase Firestore, deployed on Vercel.</p><p style="margin-top:8px"><a href="https://ai-brand-tracker-sg.vercel.app" target="_blank" rel="noopener">Open live app</a></p></div>
+      <div class="card"><small>Full-stack app</small><h3>HealthSetu</h3><p>Telehealth platform with appointment booking: React 19, Express, MongoDB, Google Calendar API and JWT auth.</p></div>
+      <div class="card"><small>Mobile app</small><h3>RideShare Lite</h3><p>Carpooling app in React Native and Expo with TypeScript, Supabase Realtime and push notifications.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">Got more work than hands?</h2>
+    <p class="lede">Send me one small project first, a landing page or a simple site, and judge me on that.</p>
+    <div class="row">
+      <a class="btn btn-wa" href="https://wa.me/918920728628?text=Hi%20Shashank%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20website%20project." target="_blank" rel="noopener">WhatsApp +91 89207 28628</a>
+      <a class="btn btn-line" href="https://github.com/Shashank-Ge" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Shashank Goel, Bengaluru</span><span>Built by hand, like the sites above.</span></div></footer>
+
+<script>
+const SITES = [{"slug": "mr-hair-crafts", "name": "Mr. Hair Crafts", "area": "Bellandur", "cat": "Men's grooming", "paper": "#141311", "accent": "#C9A15B"}, {"slug": "the-glam-room", "name": "The Glam Room", "area": "JP Nagar", "cat": "Women's salons", "paper": "#16111A", "accent": "#E3A6C0"}, {"slug": "perfect-care-family-salon", "name": "Perfect Care Family Salon", "area": "JP Nagar", "cat": "Unisex salons", "paper": "#F7FAF8", "accent": "#1D6B5F"}, {"slug": "style-mantra-unisex-salon", "name": "Style Mantra Unisex Salon", "area": "Bellandur", "cat": "Unisex salons", "paper": "#FCFAF7", "accent": "#4B2A7B"}, {"slug": "royal-mens-salon", "name": "Royal Mens Salon", "area": "Bellandur", "cat": "Men's grooming", "paper": "#0F141B", "accent": "#8FC1E3"}, {"slug": "eves-chetana-salon", "name": "Eve's Chetana Salon & Makeup Studio", "area": "JP Nagar", "cat": "Makeup studios", "paper": "#FFF9F7", "accent": "#8E3563"}, {"slug": "embellish-salon", "name": "Embellish Salon", "area": "HSR Layout", "cat": "Women's salons", "paper": "#FBF8FA", "accent": "#7D4E7A"}, {"slug": "sea-unisex-salon", "name": "Sea Unisex Salon", "area": "Whitefield", "cat": "Unisex salons", "paper": "#F5F9FB", "accent": "#17698A"}, {"slug": "mens-cave-barber-shop", "name": "Mens Cave Barber Shop", "area": "Bellandur", "cat": "Men's grooming", "paper": "#141311", "accent": "#C9A15B"}, {"slug": "rise-beauty-studio", "name": "Rise Beauty Studio", "area": "HSR Layout", "cat": "Unisex salons", "paper": "#FFFCF5", "accent": "#9A6A12"}, {"slug": "namma-beauty-world", "name": "Namma Beauty World", "area": "HSR Layout", "cat": "Unisex salons", "paper": "#F6F8F3", "accent": "#3E6B3A"}, {"slug": "glam-zone-womens-salon", "name": "Glam Zone Women's Salon", "area": "HSR Layout", "cat": "Women's salons", "paper": "#FFF9F7", "accent": "#8E3563"}, {"slug": "feather-touch-salon", "name": "Feather Touch Salon for Women", "area": "HSR Layout", "cat": "Women's salons", "paper": "#FFF8F6", "accent": "#B5545C"}, {"slug": "lotus-beauty-salon", "name": "Lotus Beauty Salon", "area": "HSR Layout", "cat": "Women's salons", "paper": "#F7FAF8", "accent": "#1D6B5F"}, {"slug": "beyond-style-unisex-salon", "name": "Beyond Style Unisex Salon", "area": "JP Nagar", "cat": "Unisex salons", "paper": "#F5F9FB", "accent": "#17698A"}, {"slug": "queens-beauty-makeup-studio", "name": "Queen's Beauty & Makeup Studio", "area": "JP Nagar", "cat": "Makeup studios", "paper": "#FFFBF3", "accent": "#8F621B"}, {"slug": "glow-touch-salon", "name": "Glow Touch Salon & Academy", "area": "JP Nagar", "cat": "Women's salons", "paper": "#F6F8F3", "accent": "#3E6B3A"}, {"slug": "dr-durga-makeup-studio", "name": "Dr. Durga Makeup Studio & Academy", "area": "JP Nagar", "cat": "Makeup studios", "paper": "#FCFAF7", "accent": "#4B2A7B"}, {"slug": "de-hair-story-mens-salon", "name": "De Hair Story Men's Salon", "area": "Whitefield", "cat": "Men's grooming", "paper": "#0F141B", "accent": "#8FC1E3"}, {"slug": "modern-unisex-saloon", "name": "Modern Unisex Saloon", "area": "Whitefield", "cat": "Unisex salons", "paper": "#FFFCF5", "accent": "#9A6A12"}, {"slug": "cutting-edge-mens-salon", "name": "Cutting Edge Men's Salon", "area": "Whitefield", "cat": "Men's grooming", "paper": "#141311", "accent": "#C9A15B"}, {"slug": "salon-brockz", "name": "Salon Brockz", "area": "Koramangala", "cat": "Unisex salons", "paper": "#F7FAF8", "accent": "#1D6B5F"}];
+const $ = s => document.querySelector(s);
+addEventListener('scroll', () => $('#nav').classList.toggle('scrolled', scrollY > 10), { passive:true });
+const cats = ['All', ...new Set(SITES.map(s => s.cat))];
+let cat = 'All', showAll = false;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function render(){
+  $('#filters').innerHTML = cats.map(c => `<button type="button" aria-pressed="${c === cat}" data-c="${esc(c)}">${esc(c)}<small>${c === 'All' ? SITES.length : SITES.filter(s => s.cat === c).length}</small></button>`).join('');
+  let list = SITES.filter(s => cat === 'All' || s.cat === cat);
+  const total = list.length;
+  if (!showAll && cat === 'All') list = list.slice(0, 9);
+  $('#grid').innerHTML = list.map(s => `
+    <a class="site" href="${s.slug}.html" target="_blank" rel="noopener">
+      <div class="frame" style="--swatch:${s.paper}">
+        <div class="bar"><i></i><i></i><i></i><span>shashank-ge.github.io/salon-demos/${s.slug}</span></div>
+        <div class="ph" style="background:${s.paper};color:${s.accent}">${esc(s.name)}</div>
+        <iframe class="shot" data-src="${s.slug}.html" title="Preview of ${esc(s.name)}" tabindex="-1" loading="lazy" aria-hidden="true"></iframe>
+      </div>
+      <div class="meta"><div><h3>${esc(s.name)}</h3><small>${esc(s.cat.replace(/s$/,''))}, ${esc(s.area)}</small></div><span class="open">Open site</span></div>
+    </a>`).join('');
+  $('#more').parentElement.style.display = (cat === 'All' && !showAll && total > 9) ? '' : 'none';
+  fit(); observe();
+}
+function fit(){ document.querySelectorAll('.frame').forEach(f => { const ifr = f.querySelector('.shot'); ifr.style.transform = `scale(${f.clientWidth/1280})`; }); }
+let io;
+function observe(){
+  io && io.disconnect();
+  io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const ifr = e.target.querySelector('.shot'); if (!ifr.src) { ifr.src = ifr.dataset.src; ifr.addEventListener('load', () => { const ph = e.target.querySelector('.ph'); if (ph) ph.remove(); }, { once:true }); } io.unobserve(e.target); } }), { rootMargin:'300px' });
+  document.querySelectorAll('.frame').forEach(f => io.observe(f));
+}
+$('#filters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.c; render(); });
+$('#more').addEventListener('click', () => { showAll = true; render(); });
+addEventListener('resize', fit);
+render();
+$('#yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
